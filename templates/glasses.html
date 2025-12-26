@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+      <!-- Our  Glasses section -->
+      <div class="glasses">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-10 offset-md-1">
+                  <div class="titlepage">
+                     <h2>Ko‘zoynaklarimiz</h2>
+                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit — ya’ni, matn tayyorlashda ishlatiladigan oddiy soxta matn. Vaqtincha mehnat va og‘riqlar bilan bog‘liq noqulayliklarga duch kelish mumkin. Eng kichik foydaga erishish uchun ham inson harakat qiladi…</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="container-fluid">
+            <div class="row">
+               {% for x in glasses %}
+               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+                  <div class="glasses_box">
+                     <figure><img src={{x.img.url}} alt="#"/></figure>
+                     <h3><span class="blu">$</span>{{x.price}}</h3>
+                     <p>Quyosh ko‘zoynaklari</p>
+                  </div>
+               </div>
+               {% endfor %}
+               <div class="col-md-12">
+                  <a class="read_more" href="#">Read More</a>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- end Our  Glasses section -->
+{% endblock content %}
